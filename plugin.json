@@ -1,0 +1,17 @@
+{
+  "name": "seo-email-newsletter-editorial-engine",
+  "displayName": "Running a Consistent, High-Open-Rate Editorial Newsletter (Vận hành bản tin Email Newsletter định kỳ có tỷ lệ mở cao)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/seo-email-newsletter-editorial-engine",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Running a Consistent, High-Open-Rate Editorial Newsletter | Vận hành bản tin Email Newsletter định kỳ có tỷ lệ mở cao - Thiết lập hệ thống bản tin biên tập lặp lại ổn định với mẫu số",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply seo-email-newsletter-editorial-engine (Vận hành bản tin Email Newsletter định kỳ có tỷ lệ mở cao) to my current task",
+    "Validate inputs and checklist for seo-email-newsletter-editorial-engine"
+  ]
+}
